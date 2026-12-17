@@ -101,4 +101,6 @@
 const cards=[...document.querySelectorAll('[data-card]')];
 function updateCounter(){const marker=innerHeight*.4;let active=cards[0];for(const card of cards){if(card.getBoundingClientRect().top<=marker)active=card;}document.getElementById('counter').textContent=active.dataset.card.padStart(2,'0');}
 addEventListener('scroll',updateCounter,{passive:true});addEventListener('resize',updateCounter);updateCounter();
-</script></body></html>
+</script>
+<noscript><aside class="pages-move-notice" data-pages-move-fallback="1" aria-label="網站搬遷公告"><strong>網站已搬遷</strong><p><a href="https://research-cards.echoofwren.workers.dev/taect-2026-zh.html" rel="noreferrer" referrerpolicy="no-referrer">前往新網址</a></p></aside></noscript>
+</body></html>

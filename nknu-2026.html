@@ -15,4 +15,6 @@
 const cards=[...document.querySelectorAll('.card')],fill=document.querySelector('.progress span'),count=document.querySelector('.counter'),dots=[...document.querySelectorAll('.dots a')];
 function update(){const el=document.scrollingElement,max=el.scrollHeight-innerHeight,p=max?el.scrollTop/max:0;fill.style.width=(p*100)+'%';let idx=0,best=1e9;cards.forEach((c,i)=>{const d=Math.abs(c.getBoundingClientRect().top);if(d<best){best=d;idx=i}});count.textContent=String(idx+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');dots.forEach((d,i)=>d.classList.toggle('active',i===idx));}
 addEventListener('scroll',update,{passive:true});addEventListener('resize',update);update();
-</script></body></html>
+</script>
+<noscript><aside class="pages-move-notice" data-pages-move-fallback="1" aria-label="網站搬遷公告"><strong>網站已搬遷</strong><p><a href="https://research-cards.echoofwren.workers.dev/nknu-2026.html" rel="noreferrer" referrerpolicy="no-referrer">前往新網址</a></p></aside></noscript>
+</body></html>
